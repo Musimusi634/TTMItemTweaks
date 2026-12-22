@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "io.github.musimusi634.ttmitemtweaks.mixin",
+  "refmap": "mixins.ttmitemtweaks.refmap.json",
+  "mixins": [
+    "EntityMethodsMixin",
+    "EntityTeleportHelperMixin",
+    "PlayerMixinMixin",
+    "TTMForgeEventHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinPriority": 2147483647,
+  "priority": 2147483647
+}
