@@ -9,4 +9,5 @@
 - Over Clockerを弱体化します。  
 攻撃速度の無視やイベントキャンセルの無効化は機能しますが、アイテムクールタイムの無効化はされなくなります。  
 
+これらの機能は`config\ttm_item_tweaks-early.toml`で設定可能です。  
 動作には[The Trial Monolith](https://github.com/kosianodanngoo/TheTrialMonolith/) が必要です。

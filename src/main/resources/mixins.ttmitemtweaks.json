@@ -5,6 +5,7 @@
   "mixins": [
     "EntityMethodsMixin",
     "EntityTeleportHelperMixin",
+    "PlayerMixin",
     "PlayerMixinMixin",
     "TTMForgeEventHandlerMixin"
   ],
@@ -12,5 +13,6 @@
     "defaultRequire": 1
   },
   "mixinPriority": 2147483647,
-  "priority": 2147483647
+  "priority": 2147483647,
+  "plugin": "io.github.musimusi634.ttmitemtweaks.TTMItemTweaksMixinPlugin"
 }
